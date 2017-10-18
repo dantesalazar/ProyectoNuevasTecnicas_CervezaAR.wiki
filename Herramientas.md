@@ -1,1 +1,1 @@
-Welcome to the ProyectoNuevasTecnicas_CervezaAR wiki!
+Las herramientas que se van a utilizar en el proyecto son las siguientes:
