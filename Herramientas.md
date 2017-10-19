@@ -8,5 +8,8 @@ Podemos crear un proyecto de Cordova en un IDE conocido como es Netbeans, solame
 La instalación de Cordova  
 La instalación de Apache Cordova (https://cordova.apache.org/) nos obliga a tener instalado Node.JS (http://nodejs.org/) para el manejo de Javascript. Por lo tanto su instalación es obligatoria.    
 Una vez instalado Node.JS, procedemos a abrir el CMD para ejecutar la siguiente sentencia: npm install -g cordova.
-Esta sentencia instalará todos los paquetes de Apache Cordova necesarios. (Video de referencia: https://www.youtube.com/watch?v=Gt4uHSiO-00)
+Esta sentencia instalará todos los paquetes de Apache Cordova necesarios. (Vídeo de referencia: https://www.youtube.com/watch?v=Gt4uHSiO-00)
+
+**Crear proyecto con Apache Cordova**
+Una vez instalado todo se procede a crear el proyecto en Netbeans. 
 
